@@ -1,0 +1,6 @@
+{
+  "name": "Portal Puskesmas Terpadu",
+  "description": "Sistem informasi puskesmas terintegrasi yang modern dengan sistem antrean online, rekam medis elektronik (RME), portal informasi kesehatan masyarakat, manajemen obat, serta integrasi layanan SatuSehat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
